@@ -26,3 +26,34 @@ a.foo {
   text-decoration-color: white;
   color: white;
 }
+
+
+
+.header h2 {
+    color: rgb(53, 88, 114);
+    font-size: 28px;
+}
+
+table {
+    width: 100%;
+    border: 2px solid rgb(53, 88, 114);
+    background-color: rgb(247, 248, 240);
+}
+
+th {
+    background-color: lightsteelblue;
+    color: rgb(53, 88, 114);
+    padding: 12px;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+caption {
+    font-size: 22px;
+    font-weight: bold;
+    color: rgb(53, 88, 114);
+    margin: 10px;
+}
+
